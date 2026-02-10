@@ -1,2 +1,21 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+void setup() {
+  Serial.begin(9600);
+  
+  
+  pinMode(6, OUTPUT); // Sets the rotation of the screen
+}
+ 
+void loop() {
+  int someValue = analogRead(A0); // Where it connects
+
+  Serial.println(someValue);
+ 
+  if (someValue > 400)
+  {
+    digitalWrite(6,HIGH); //Turn on LED
+  }
+  else {
+    digitalWrite(6,LOW);// Turn of LED
+  }
+  delay(100) ; // small delay
+}
